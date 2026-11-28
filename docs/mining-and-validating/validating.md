@@ -2,7 +2,7 @@
 
 How validators check service and what independent operation must demonstrate.
 
-*Updated 22 October 2026*
+*Updated 28 November 2026*
 
 > [!NOTE]
 > General validator onboarding is not open yet. The initial mechanism and operator package still need qualification. See [Network status](../network/network-status.md).
@@ -24,6 +24,14 @@ A validator must not score a miner it controls. Operating keys, node access, adm
 ## Before publishing weights
 
 The release must identify the intended network and subnet, reproduce scores from recorded inputs, bound sponsorship and stipend budgets, handle unavailable or dishonest miners and show how operators recover after interruption. Weight publication must be explicitly enabled after those checks; ordinary installation should not publish it.
+
+## Light validator for subnet 27
+
+Validators already registered on Bittensor mainnet subnet 27 can run the [Komms light validator](../../tools/light-validator/README.md) in place of a weight job that puts all weight on UID 203. Once a round it reads the weights last revealed by the Komms validator (UID 106) and sets the same weights with the operator's own hotkey. It runs no Kaspa node, keeps no index and probes no miner. Its default mode is a dry run that prints the exact weight set, opens no wallet and writes no files.
+
+The light validator does not score miners and is not independent validation. Every validator that runs it copies one validator's row, so the Komms validator's measurements decide those weights. If the Komms validator's last commit is more than 2,880 blocks old, about eight rounds, the program sets UID 203 at 100%. The program's README lists its other limits.
+
+The Komms validator scores the index-only stage, measured against service on Kaspa Testnet 10. Some admitted miners are operated by Komms. They are scored by the same rules as every other admitted miner, with no reserved share and no cap. That is a limit of this stage: independent scoring needs outside validators running the full operator package, which is not open yet.
 
 ## Get involved
 
