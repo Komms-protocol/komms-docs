@@ -2,7 +2,7 @@
 
 The team's dated deployment account and the remaining public-beta gates.
 
-*Reviewed 30 October 2026; deployment evidence last reviewed 21 October 2026; subnet control proof accepted 25 October 2026*
+*Reviewed 30 October 2026; deployment evidence last reviewed 21 October 2026; subnet control proof accepted 25 October 2026; subnet 27 weight publication observed 28 November 2026*
 
 This is a manually maintained report. It does not report live uptime, revenue
 or current chain metrics. [Evidence and claim boundaries](evidence.md) explains
@@ -13,18 +13,16 @@ what each kind of evidence establishes.
 | Network | Identifier | Recorded role |
 | --- | --- | --- |
 | Kaspa testnet | Testnet 10 | Current Komms test environment |
-| Bittensor testnet | Subnet 503 | Validator and miner qualification |
-| Bittensor mainnet | Subnet 27 | Intended production subnet; investors hold the netuid 27 owner key |
+| Bittensor mainnet | Subnet 27 | Intended production subnet; the Komms validator publishes weights there; investors hold the netuid 27 owner key |
 
-A control proof was accepted on 25 October 2026. The Komms mechanism is not claimed to be operating on netuid 27. Ownership and the accepted proof do not establish weight publication or operator payments.
+A control proof was accepted on 25 October 2026. As of 28 November 2026 the Komms validator publishes weights on netuid 27 for the miners it has admitted, measured on their Kaspa Testnet 10 service. That is one validator's scoring. Miners earn subnet rewards only as far as the stake-weighted consensus of all validators follows it. Neither ownership nor weight publication establishes operator payments.
 The recorded 18-19 October chain observations still carried the previous Orion
 identity. Check [Taostats](https://taostats.io/subnets/27/) for its current
 chain presentation; no live metrics are copied into this report.
 
 ## Current operating stage
 
-- The recorded Komms deployment runs on Kaspa TN10, with a team-run testnet
-  validator on Bittensor subnet 503.
+- The recorded Komms deployment runs on Kaspa TN10.
 - The launch build is under integration. Merged code has not established a
   deployed v4 service or a public-beta release.
 - Current incentive qualification is index-first. Required store, serve and

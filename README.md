@@ -10,11 +10,12 @@ index and store the work.
 [Whitepaper and papers](docs/network/papers.md)
 
 > **Development stage:** Komms is preparing its public beta. The recorded
-> deployment is on Kaspa Testnet 10 and Bittensor testnet subnet 503.
-> Investors hold the owner key for Bittensor mainnet netuid 27, and a control
-> proof was accepted on 25 October 2026. The Komms mechanism is not claimed
-> to be operating there; ownership does not establish weight publication or
-> operator payments.
+> deployment is on Kaspa Testnet 10. Investors hold the owner key for
+> Bittensor mainnet netuid 27, and a control proof was accepted on 25 October
+> 2026. As of 28 November 2026 the Komms validator publishes weights there for
+> the miners it has admitted, measured on their Testnet 10 service. Whether
+> those miners earn subnet rewards depends on the other validators' weights as
+> well. No operator payments are established.
 > [Current status and launch gates](docs/network/network-status.md).
 
 ## The product and its demand
