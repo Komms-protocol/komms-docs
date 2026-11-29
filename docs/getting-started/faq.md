@@ -2,7 +2,7 @@
 
 Short answers to the questions people ask most about Komms.
 
-*Updated 28 November 2026*
+*Updated 29 November 2026*
 
 > [!NOTE]
 > This guide describes the planned public beta. See [Network status](../network/network-status.md) for availability and qualification.
@@ -53,7 +53,7 @@ There's no automatic import at launch. On the Large communities plan, we help yo
 
 ## Is Komms on mainnet?
 
-The recorded Komms deployment uses Kaspa Testnet 10. Investors hold the Bittensor mainnet netuid 27 owner key, and a control proof was accepted on 25 October 2026. As of 28 November 2026 the Komms validator publishes weights there for the miners it has admitted, measured on their Testnet 10 service. Messaging itself still runs on Testnet 10, and Komms is not paying operators. See [Network status](../network/network-status.md) for where things stand.
+The recorded Komms deployment uses Kaspa Testnet 10. Investors hold the Bittensor mainnet netuid 27 owner key, and a control proof was accepted on 25 October 2026. As of 29 November 2026 the Komms validator publishes weights there for the miners it has admitted, measured on their Testnet 10 service. Messaging itself still runs on Testnet 10, and Komms is not paying operators. See [Network status](../network/network-status.md) for where things stand.
 
 ## How do I contact you?
 

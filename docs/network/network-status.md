@@ -2,7 +2,7 @@
 
 The team's dated deployment account and the remaining public-beta gates.
 
-*Reviewed 30 October 2026; deployment evidence last reviewed 21 October 2026; subnet control proof accepted 25 October 2026; subnet 27 weight publication observed 28 November 2026*
+*Reviewed 30 October 2026; deployment evidence last reviewed 21 October 2026; subnet control proof accepted 25 October 2026; subnet 27 weight publication observed 29 November 2026*
 
 This is a manually maintained report. It does not report live uptime, revenue
 or current chain metrics. [Evidence and claim boundaries](evidence.md) explains
@@ -15,7 +15,7 @@ what each kind of evidence establishes.
 | Kaspa testnet | Testnet 10 | Current Komms test environment |
 | Bittensor mainnet | Subnet 27 | Intended production subnet; the Komms validator publishes weights there; investors hold the netuid 27 owner key |
 
-A control proof was accepted on 25 October 2026. As of 28 November 2026 the Komms validator publishes weights on netuid 27 for the miners it has admitted, measured on their Kaspa Testnet 10 service. That is one validator's scoring. Miners earn subnet rewards only as far as the stake-weighted consensus of all validators follows it. Neither ownership nor weight publication establishes operator payments.
+A control proof was accepted on 25 October 2026. As of 29 November 2026 the Komms validator publishes weights on netuid 27 for the miners it has admitted, measured on their Kaspa Testnet 10 service. That is one validator's scoring. Miners earn subnet rewards only as far as the stake-weighted consensus of all validators follows it. Neither ownership nor weight publication establishes operator payments.
 The recorded 18-19 October chain observations still carried the previous Orion
 identity. Check [Taostats](https://taostats.io/subnets/27/) for its current
 chain presentation; no live metrics are copied into this report.

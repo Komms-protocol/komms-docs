@@ -2,7 +2,7 @@
 
 How validators check service and what independent operation must demonstrate.
 
-*Updated 28 November 2026*
+*Updated 29 November 2026*
 
 > [!NOTE]
 > General validator onboarding is not open yet. The initial mechanism and operator package still need qualification. See [Network status](../network/network-status.md).
