@@ -45,6 +45,7 @@ User guides describe the planned public beta. Read [Network status](network/netw
 
 - [Mining on Komms](mining-and-validating/mining.md)
 - [Validating on Komms](mining-and-validating/validating.md)
+- [Komms miner release key](mining-and-validating/release-key.md)
 
 ## Developers
 
