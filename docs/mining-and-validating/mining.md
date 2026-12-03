@@ -35,6 +35,16 @@ A binary being present is not an upgrade check. A fresh database starting succes
 
 Hardware requirements, firewall rules, supported systems and exact installation commands will be published with the qualified package. Kaspa node synchronisation can take hours; installation completion is not node readiness.
 
+## Public mainnet setup
+
+After Komms announces public mainnet onboarding, follow the [pack 1.0.17 operator guide](https://front.komms.app/miner/guide.md) for hardware, firewall and signed installation steps.
+
+Wait for `chain sync: synced` and `stage: 4 of 5, registration and attestation`. Register the hotkey on Finney subnet 27, then run the one-line command from `sudo komms-miner attest` on the workstation that holds the hotkey. It uses the Python from `btcli`.
+
+After attesting, publish your axon and configure the permanent name as described in the pack guide. The admission service discovers your axon before checking eligibility. Public miners use signed validator requests under the caller ID `validator:<validator-hotkey-SS58>` and require no shared secret.
+
+Keep only a small mainnet KAS fee float in the miner wallet. Its sole recovery key is the root-only `/etc/komms/miner-wallet.hex` file. Keep a secure offline copy.
+
 ## Initial operators
 
 Contact [info@komms.app](mailto:info@komms.app) with your operating experience and proposed host. Do not include seeds, keys or wallet files. The [subnet website](https://komms-landing-landing-page.up.railway.app/subnet.html) provides the project overview; it is not an installer or registration instruction.
