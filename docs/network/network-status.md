@@ -2,7 +2,7 @@
 
 The team's dated deployment account and the remaining public-beta gates.
 
-*Reviewed 30 October 2026; deployment evidence last reviewed 21 October 2026; subnet control proof accepted 25 October 2026; subnet 27 weight publication observed 29 November 2026*
+*Reviewed 30 October 2026; deployment evidence last reviewed 21 October 2026; subnet control proof accepted 25 October 2026; subnet 27 weight publication observed 29 November 2026; miner onboarding opened 11 December 2026*
 
 This is a manually maintained report. It does not report live uptime, revenue
 or current chain metrics. [Evidence and claim boundaries](evidence.md) explains
@@ -27,8 +27,9 @@ chain presentation; no live metrics are copied into this report.
   deployed v4 service or a public-beta release.
 - Current incentive qualification is index-first. Required store, serve and
   v4 relay probes need separate activation and acceptance evidence.
-- General miner and validator onboarding is not open. A first operator group
-  is helping qualify the installation and scored-state journeys.
+- Miner onboarding on Kaspa Testnet 10 is open from 11 December 2026. Each
+  admission is approved by hand, and the first wave is capped at 20 miners. See
+  [Mining](../mining-and-validating/mining.md). Validator onboarding is not open.
 - Team and Community plans payable by card or KAS are **available soon**,
   following the 20 October 2026 catalog amendment. Nothing is purchasable yet.
   This repository does not report subscriptions sold, customer revenue or
