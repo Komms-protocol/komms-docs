@@ -39,4 +39,4 @@ The [operator guide](https://front.komms.app/miner/guide.md) lists the hardware,
 
 Follow the [operator guide](https://front.komms.app/miner/guide.md) to install miner release 1.0.18 on Kaspa Testnet 10 and sync it. Each admission is approved by hand, and the first wave is capped at 20 miners. A new miner is admitted without the serving role at first and is promoted to serving after it passes the checks the guide lists.
 
-Before you register a hotkey on subnet 27, email [info@komms.app](mailto:info@komms.app) to ask for a slot. Send admission requests and questions to the same address. Do not include seeds, keys or wallet files. The [subnet website](https://komms-landing-landing-page.up.railway.app/subnet.html) provides the project overview; it is not an installer or registration instruction.
+Before you register a hotkey on subnet 27, email [info@komms.app](mailto:info@komms.app) to ask for a slot. Send admission requests and questions to the same address. Do not include seeds, keys or wallet files. The [subnet website](https://komms.app/subnet) provides the project overview; it is not an installer or registration instruction.
