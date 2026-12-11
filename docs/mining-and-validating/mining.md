@@ -2,10 +2,10 @@
 
 What a Komms miner provides, how work is measured and what an operator must qualify before serving users.
 
-*Updated 30 October 2026*
+*Updated 11 December 2026*
 
 > [!NOTE]
-> General onboarding is not open yet. The turnkey package is still being qualified with initial operators. Do not send funds or register a hotkey based on this guide. [Network status](../network/network-status.md) records readiness.
+> Miner onboarding on Kaspa Testnet 10 is open from 11 December 2026. See [Apply](#apply) before you send funds or register a hotkey. [Network status](../network/network-status.md) records readiness.
 
 ## The work
 
@@ -33,8 +33,10 @@ The release package must pin its source and binaries, verify prerequisites and e
 
 A binary being present is not an upgrade check. A fresh database starting successfully is not proof that the previous host's accepted work was restored. Qualification must exercise those cases.
 
-Hardware requirements, firewall rules, supported systems and exact installation commands will be published with the qualified package. Kaspa node synchronisation can take hours; installation completion is not node readiness.
+The [operator guide](https://front.komms.app/miner/guide.md) lists the hardware, firewall rules, supported system and exact installation commands. Kaspa node synchronisation can take hours; installation completion is not node readiness.
 
-## Initial operators
+## Apply
 
-Contact [info@komms.app](mailto:info@komms.app) with your operating experience and proposed host. Do not include seeds, keys or wallet files. The [subnet website](https://komms-landing-landing-page.up.railway.app/subnet.html) provides the project overview; it is not an installer or registration instruction.
+Follow the [operator guide](https://front.komms.app/miner/guide.md) to install miner release 1.0.18 on Kaspa Testnet 10 and sync it. Each admission is approved by hand, and the first wave is capped at 20 miners. A new miner is admitted without the serving role at first and is promoted to serving after it passes the checks the guide lists.
+
+Before you register a hotkey on subnet 27, email [info@komms.app](mailto:info@komms.app) to ask for a slot. Send admission requests and questions to the same address. Do not include seeds, keys or wallet files. The [subnet website](https://komms.app/subnet) provides the project overview; it is not an installer or registration instruction.

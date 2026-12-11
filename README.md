@@ -4,7 +4,7 @@ Komms is building private messaging for teams and communities, with user-held
 identities on Kaspa and a Bittensor subnet for the operators who deliver,
 index and store the work.
 
-[Website](https://komms-landing-landing-page.up.railway.app/) ·
+[Website](https://komms.app/) ·
 [Subnet 27 on Taostats](https://taostats.io/subnets/27/) ·
 [Network status](docs/network/network-status.md) ·
 [Whitepaper and papers](docs/network/papers.md)

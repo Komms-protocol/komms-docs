@@ -4,7 +4,7 @@ The draft description of website data handling and where to find the current not
 
 *Updated 30 October 2026*
 
-The full notice is on the **[current Komms website](https://komms-landing-landing-page.up.railway.app/privacy.html)**.
+The full notice is on the **[current Komms website](https://komms.app/privacy)**.
 
 The draft below describes intended processing; it is not verification of the live site or a final approved notice:
 

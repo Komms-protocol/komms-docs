@@ -4,6 +4,7 @@ Changes to the Komms documentation, newest first.
 
 | Date | Change |
 | --- | --- |
+| 11 December 2026 | Miner onboarding on Kaspa Testnet 10 is open. `docs/mining-and-validating/mining.md` links the operator guide for release 1.0.18 and names [info@komms.app](mailto:info@komms.app) for slots and admission requests; `docs/network/network-status.md` records the opening. |
 | 30 November 2026 | Wording on who runs some admitted miners updated in `docs/mining-and-validating/validating.md`. |
 | 30 November 2026 | The SHA-256 of the miner release key is published under `docs/mining-and-validating/release-key.md`, separate from the download server. |
 | 29 November 2026 | Light validator for subnet 27 published under `tools/light-validator/`. Status wording updated: the Komms validator publishes weights on subnet 27 for admitted miners; copying its weights is not independent validation; miners operated by Komms on separate hosts are scored by the same rules as others. Mentions of a team validator on Bittensor testnet subnet 503 are removed; it no longer runs. |
