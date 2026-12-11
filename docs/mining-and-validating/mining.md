@@ -19,7 +19,7 @@ Validators compare answers with their own Kaspa nodes and use bounded probes. A 
 
 Bittensor emissions reward measured work according to validator weights and chain rules. The planned launch programme would separately audit sponsored Kaspa costs and repay accepted claims in alpha from an operator-program pot. Operating repayments have not been established. A probe stipend is also separate from customer demand. See [Incentives and funding](../network/incentives.md).
 
-Emissions, alpha price, claim acceptance and liquidity are variable. Komms does not promise a fixed return, cost coverage or repayment from emissions. Operators need a spending limit, a funded Kaspa wallet and enough resources to remain online while claims are reviewed.
+Miner emissions on subnet 27 are 100% burned today. Emissions, alpha price, claim acceptance and liquidity are variable. Komms does not promise a fixed return, cost coverage or repayment from emissions. Operators need a spending limit, a funded Kaspa wallet and enough resources to remain online while claims are reviewed.
 
 ## What turnkey setup must cover
 
@@ -37,6 +37,6 @@ The [operator guide](https://front.komms.app/miner/guide.md) lists the hardware,
 
 ## Apply
 
-Follow the [operator guide](https://front.komms.app/miner/guide.md) to install miner release 1.0.18 on Kaspa Testnet 10 and sync it. Each admission is approved by hand, and the first wave is capped at 20 miners. A new miner is admitted without the serving role at first and is promoted to serving after it passes the checks the guide lists.
+Follow the [operator guide](https://front.komms.app/miner/guide.md) to install miner release 1.0.18 on Kaspa Testnet 10 and sync it. A new miner is admitted without the serve role at first and is promoted to serve after it passes the checks the guide lists.
 
-Before you register a hotkey on subnet 27, email [info@komms.app](mailto:info@komms.app) to ask for a slot. Send admission requests and questions to the same address. Do not include seeds, keys or wallet files. The [subnet website](https://komms.app/subnet) provides the project overview; it is not an installer or registration instruction.
+Anyone can register a hotkey on subnet 27. In the first wave, the Komms validator scores up to 20 miners that we admit by hand, so before you pay for registration, say hello in the [official Komms channel on the Bittensor Discord](https://discord.com/channels/799672011265015819/1537190259748507748). We help you set up a Komms account and continue in an encrypted Komms chat. You never need to share personal contact details, and never post seeds, keys or wallet files. Automatic admission, with no sign-up message, is planned next. The [subnet website](https://komms.app/subnet) provides the project overview; it is not an installer or registration instruction.
