@@ -27,8 +27,9 @@ chain presentation; no live metrics are copied into this report.
   deployed v4 service or a public-beta release.
 - Current incentive qualification is index-first. Required store, serve and
   v4 relay probes need separate activation and acceptance evidence.
-- Miner onboarding on Kaspa Testnet 10 is open from 11 December 2026. Each
-  admission is approved by hand, and the first wave is capped at 20 miners. See
+- Miner onboarding on Kaspa Testnet 10 is open from 11 December 2026. Admission
+  is automatic: the Komms validator admits new miners on probation and promotes
+  them to serve after three clean rounds, up to 20 miners in total. See
   [Mining](../mining-and-validating/mining.md). Validator onboarding is not open.
 - Team and Community plans payable by card or KAS are **available soon**,
   following the 20 October 2026 catalog amendment. Nothing is purchasable yet.
