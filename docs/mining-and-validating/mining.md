@@ -39,4 +39,8 @@ The [operator guide](https://front.komms.app/miner/guide.md) lists the hardware,
 
 Follow the [operator guide](https://front.komms.app/miner/guide.md) to install miner release 1.0.18 on Kaspa Testnet 10 and sync it. A new miner is admitted without the serve role at first and is promoted to serve after it passes the checks the guide lists.
 
+During probation, run `sudo komms-miner name` and follow the Permanent name
+section of the [operator guide](https://front.komms.app/miner/guide.md).
+Configure Caddy and confirm HTTPS works before promotion.
+
 Anyone can register a hotkey on subnet 27. Admission is automatic: the Komms validator finds your miner from its axon, admits it on probation and promotes it to serve after three clean rounds. Places are limited to 20 miners in total, one new miner per 24 hours and one miner per coldkey, so check the current count on the [miner dashboard](https://miners.komms.app) before you pay for registration. Open your miner's ports 18080, 18081 and 18083 to the Komms validator at 152.53.81.189 only; the [miner guide](https://front.komms.app/miner/guide.md) shows how. For help, say hello in the [official Komms channel on the Bittensor Discord](https://discord.com/channels/799672011265015819/1537190259748507748). We help you set up a Komms account and continue in an encrypted Komms chat. You never need to share personal contact details, and never post seeds, keys or wallet files. The [subnet website](https://komms.app/subnet) provides the project overview; it is not an installer or registration instruction.
