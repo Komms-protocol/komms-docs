@@ -2,7 +2,7 @@
 
 Devices encrypt and sign, operators deliver and store, Kaspa orders commitments, and Bittensor allocates rewards for measured service.
 
-*Updated 30 October 2026*
+*Updated 13 December 2026*
 
 > [!NOTE]
 > This page describes the target architecture. [Network status](network-status.md) records what is operating; [What Komms runs](what-we-run.md) identifies team-controlled dependencies.
@@ -29,7 +29,9 @@ Identity changes and private-conversation control events use the ordered control
 
 An identity is held in a Kaspa covenant. Its owner and recovery keys authorise the relevant state transitions. Komms does not hold a key that grants control over a user's identity.
 
-Verifiers reconstruct the history against the pinned template and node state. A successful live check requires an open author identity and the necessary records. This independent verification flow is planned. Its proposed public records store would depend on the launch publisher and paid storage provider; credential-free retrieval has not yet been qualified.
+In the app, each session trusts one operator chosen at random for identity and chain answers, and switches if that operator fails. The app checks that every answer is signed by the operator it asked, so a false answer can be tied to that operator. Private messages stay encrypted between participants, and the app checks message signatures against the owner key that operator supplied. It does not rebuild chain history, require two operators to agree, or re-prove every refresh.
+
+A subnet validator compares operator answers with settled chain and identity facts, including username, identity and whether the account is live. Under the current verification rule, a signed answer that contradicts settled facts is a fault that removes that operator's admission for that scoring period. Today this runs on one team-operated testnet validator that samples a small set of settled identities each period; unsigned, invalid-signature or missing responses count as unavailable rather than faults, and closed identities are not sampled. Until a fault is caught, the operator you asked can name the wrong account owner or payment coin, or report a batch as accepted when it was not. A new device, and a new member of a conversation, reads forward only from when it joined. See [Message delivery and anchoring](../security-and-privacy/delivery-and-anchoring.md) and [What Komms runs](what-we-run.md).
 
 ## Operators and incentives
 

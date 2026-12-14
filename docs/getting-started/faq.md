@@ -2,7 +2,7 @@
 
 Short answers to the questions people ask most about Komms.
 
-*Updated 29 November 2026*
+*Updated 13 December 2026*
 
 > [!NOTE]
 > This guide describes the planned public beta. See [Network status](../network/network-status.md) for availability and qualification.
@@ -37,7 +37,7 @@ Voice and video calls, end-to-end encrypted, are **coming soon**.
 
 ## What does "anchored" mean on a message?
 
-Delivery and anchoring are separate. An accepted anchor commits to message identifiers on Kaspa. Checking a message then requires the relevant identity records, template and node state; the author must remain open for a fresh live check. See [Message delivery and anchoring](../security-and-privacy/delivery-and-anchoring.md).
+Delivery and anchoring are separate. An accepted anchor commits to message identifiers on Kaspa. In the app, anchoring and identity status come from signed replies from one operator per session, rather than your own node or two independent operators. Separately, a subnet validator samples operator answers against settled facts, so a dishonest reply can still reach a user before a fault is caught. Fresh checks end when an author closes their identity. See [Message delivery and anchoring](../security-and-privacy/delivery-and-anchoring.md).
 
 ## What happens if I lose my phone?
 
