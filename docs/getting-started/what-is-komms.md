@@ -2,7 +2,7 @@
 
 Messaging for teams and communities, with encrypted private content and identities held on Kaspa.
 
-*Updated 30 October 2026*
+*Updated 13 December 2026*
 
 > [!NOTE]
 > This guide describes the planned public beta. See [Network status](../network/network-status.md) for availability and qualification.
@@ -28,7 +28,7 @@ Both use the same app and the same account. Read [Komms Business or Komms Commun
 - **Sign in with a passkey.** No password to leak or phish. See [Create your account](create-your-account.md).
 - **Flat pricing.** One price per workspace or server, with no per-seat fees and no member limits. See [Plans and pricing](plans-and-pricing.md).
 - **An operator network.** The design separates delivery, indexing and storage into measurable services. Kaspa orders commitments and Bittensor allocates rewards. Some launch services remain team-operated. See [How Komms works](../network/how-komms-works.md).
-- **Records you can keep.** Accepted anchors let a verifier check message commitments against Kaspa, when the required records and live state are available. See [Message delivery and anchoring](../security-and-privacy/delivery-and-anchoring.md).
+- **Records you can keep.** Accepted anchors commit to message identifiers on Kaspa. Today the app uses signed answers from one operator per session, while a subnet validator separately probes a sample of operator answers against settled facts; full private-history export with offline consistency checks and network-backed live checks is planned, not available. See [Message delivery and anchoring](../security-and-privacy/delivery-and-anchoring.md) and [Export your history](../using-komms/export-your-history.md).
 
 > [!NOTE]
 > Komms is preparing for its public beta. These guides describe the intended beta product, rather than a list of live capabilities. For where things stand today, see [Network status](../network/network-status.md).

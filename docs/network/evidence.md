@@ -3,7 +3,7 @@
 Use this page to distinguish a design commitment, a reported test result and
 an operating service.
 
-*Updated 30 October 2026*
+*Updated 13 December 2026*
 
 ## Reading the evidence
 
@@ -54,10 +54,15 @@ claim.
 
 ## Availability and verification
 
-Independent history verification is planned, not available. It would need the message, supporting records, the
-accepted template and node access while the author's identity remains open.
-A fresh check after closure cannot establish the old history; an earlier
-recorded result remains a local observation.
+In the app, identity and anchor status come from signed replies from one
+operator per session, with validator probes checking operator answers against
+settled facts. Full private-history export and its checker are planned, not
+available. When built, some consistency checks are intended to work offline on
+included records, while fresh checks of account authority will still require
+network access while the author's identity remains open. A fresh check after
+closure cannot establish current authority; an earlier recorded result remains
+a local observation. See [Message delivery and anchoring](../security-and-privacy/delivery-and-anchoring.md)
+and [Export your history](../using-komms/export-your-history.md).
 
 The public records store is proposed, not operating. Its planned availability
 would depend on Komms continuing to pay the storage provider. Public-record

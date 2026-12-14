@@ -2,7 +2,7 @@
 
 How fast delivery differs from a later, verifiable commitment on Kaspa.
 
-*Updated 30 October 2026*
+*Updated 13 December 2026*
 
 > [!NOTE]
 > This guide describes the public-beta design, not a measured production latency or availability promise. See [Network status](../network/network-status.md).
@@ -20,7 +20,7 @@ Delivery can happen before anchoring. A relay's acknowledgement does not establi
 | Anchor pending | The identifier is awaiting an accepted anchor |
 | Anchored | The identifier is included in an accepted Kaspa anchor |
 
-Independent verification is a planned capability, not an available client result. The following labels describe its intended outcomes. **Verified** requires checking with your own node, or nodes run by two independent operators. **Single node** records a weaker observation. Neither label proves who physically held the signing key.
+Sent and received states reflect activity on your device. Identity and anchoring status come from one session operator's signed replies, not your own node or two independent operators. See [What verification requires](#what-verification-requires).
 
 ## Sponsorship and waiting
 
@@ -38,8 +38,10 @@ The canonical history uses Kaspa's accepted anchor order and the message relatio
 
 ## What verification requires
 
-A fresh check needs the message, the required identity and anchor records, the pinned covenant template and access to the appropriate node state. The author's identity must remain open for the live-identity check. A closed lineage cannot receive a fresh successful live check under this model.
+Each session picks one operator at random for identity and chain answers, switching if it fails. The app checks that each reply is signed by that operator, keeps private messages encrypted between participants, and checks message signatures against the owner key that operator supplied. It does not rebuild chain history, require two operators to agree, or re-prove every refresh.
 
-A saved earlier verification result remains a record of what that verifier observed then. It is not a new network observation. See [Export your history](../using-komms/export-your-history.md).
+Separately, a subnet validator probes operator answers against settled chain and identity facts (username, identity and live status). Under the current verification rule, a signed contradiction is a fault that removes that operator's admission for that scoring period. Today this runs on one team-operated testnet validator sampling a small set of settled open identities each period; unsigned, invalid-signature or missing replies count as unavailable rather than faults, and closed identities are not sampled.
 
-Anchoring establishes the signed commitment and its place in an identity's history. It does not establish the exact send time, delivery, which device signed, or that its key holder was the rightful owner.
+Until a fault is recorded, the operator you asked can return a wrong owner key or payment coin, or report an unaccepted batch as accepted. New devices and new conversation members read forward only from when they joined. Fresh checking ends when an author's identity closes; old saved observations are not fresh proof. See [Export your history](../using-komms/export-your-history.md) and [What Komms runs](../network/what-we-run.md).
+
+An accepted Kaspa anchor records a signed commitment in an identity's history. In the app, a signed operator reply identifies who reported that status and owner key; it is not an independent chain proof from your own node. Neither anchoring nor an in-app check proves delivery, which device signed, exact message time, or that the key holder was the rightful owner.

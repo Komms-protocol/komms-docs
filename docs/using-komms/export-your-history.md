@@ -2,7 +2,7 @@
 
 The planned full private-history export and its verification limits.
 
-*Updated 30 October 2026*
+*Updated 13 December 2026*
 
 > [!NOTE]
 > Full private-history export is planned, not available. Current public-channel JSON export is not a complete private-history archive. The rest of this guide describes the intended export design. See [Network status](../network/network-status.md) for availability.
@@ -17,21 +17,13 @@ Once released, full private-history export is intended to be available on every 
 
 ## Offline and fresh checks
 
-Offline checks can test the included signatures and record consistency. They cannot establish today's live identity state or detect every omission from an archive.
+Full private-history export and its checker are planned, not available. When built, some consistency checks are intended to work offline on the included signatures and records, while fresh checks of account authority will still require network access while the author's identity remains open.
 
-A fresh network check also needs the required public records, a pinned covenant template and node access while the author's identity remains open. Verification uses your own node or two independently operated nodes. One node gives a weaker observation.
+Offline checks can test signatures and consistency against the included records only; they cannot establish today's live identity state or detect every omission from an archive. Any fresh check of live authority or anchoring depends on the network evidence available at the time. For how the app checks live answers today, see [Message delivery and anchoring](../security-and-privacy/delivery-and-anchoring.md).
 
-| Result | Meaning |
-| --- | --- |
-| Verified | The required checks succeeded using your own node or two independent operators |
-| Single node | A check based on one operator only |
-| Cannot check | Required network state, records or other evidence are unavailable |
-| Not found | No matching record was found in the queried source |
-| Failed | The supplied records fail the required consistency or authorisation checks |
+Closing an identity ends fresh live-identity checks. A result recorded before closure remains an earlier observation, not proof of current state. Full private-history export is not available, so do not close an identity in reliance on that planned feature. See [Close your account](close-your-account.md).
 
-Closing an identity prevents a fresh successful live-identity check. A result recorded before closure remains an earlier observation, not proof of current state. Full private-history export is not available, so do not close an identity in reliance on that planned feature. See [Close your account](close-your-account.md).
-
-A successful check establishes the signature and place in the author's anchored history. It does not establish exact send time, physical device or rightful key ownership.
+Neither offline record checks nor fresh network checks prove delivery, exact send time, physical device or rightful key ownership.
 
 ## Backups and keys
 
